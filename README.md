@@ -29,33 +29,51 @@ Tradução para o português brasileiro dos dois jogos **Yahari Game demo Ore no
 
 | Versão | Estado | Resumo |
 |---|---|---|
-| Até a V1.11 | Publicada | Textos 100% no arquivo; 99,4% confirmados legíveis no jogo |
+| V1.14 | Publicada (mais recente) | Varredura completa das 1.296 imagens com texto; imagens otimizadas (76 MB); textos 100% no arquivo e legíveis no jogo, inclusive nas cenas verticais | 
+| V1.13 | Publicada | Balões das cenas de escrita vertical traduzidos (59 imagens) | 
+| Até a V1.11 | Publicada | Textos 100% no arquivo; cenas de escrita vertical legíveis (V1.11) |
 
-A versão mais recente documentada aqui é a **V1.11**. As 198 mensagens das cenas de escrita vertical ainda não renderizam legíveis (a fonte não tem a tabela de orientação vertical); correção em teste.
+A versão mais recente é a **V1.14**. As 198 mensagens das cenas de escrita vertical já renderizam legíveis no jogo (cenas legíveis na V1.11 e balões traduzidos na V1.13), e a V1.14 fez a varredura completa das imagens com texto, com imagens otimizadas (76 MB).
 
 ## O que cada versão traz
 
-### Até a V1.11 — O que está traduzido
+- **V1** — base inicial: tradução completa dos dois jogos, menus, manual e redação inicial em PT-BR, com a fonte original.
+- **V1.1** — primeira release pública; fonte arredondada (M PLUS Rounded 1c) no lugar da original.
+- **V1.2** — restaura a fonte original da V1, mantendo tradução completa, menus, manual e redação inicial em PT-BR.
+- **V1.3** — menus, tela de título e logos em PT-BR; corrige a redação de leitura e a caixa de diálogo.
+- **V1.4** — corrige a ordem dos caracteres das falas (texto antes corrompido).
+- **V1.5** — corrige as falas da cena final, que não apareciam.
+- **V1.6** — corrige o caractere faltando no fim das mensagens; texto do save em PT-BR.
+- **V1.7** — menus e opções em PT-BR; remove o caractere japonês que sobrava no fim das falas; fonte com acentos nas letras originais.
+- **V1.8** — mapa e menus em PT-BR; corrige o símbolo de coração da Haruno e um símbolo que faltava na fonte.
+- **V1.9** — corrige os símbolos faltantes (♪) e o mapa.
+- **V1.10** — título e logos em PT-BR; corrige caracteres faltantes e remove o lixo no fim das mensagens.
+- **V1.11** — cenas de escrita vertical legíveis.
+- **V1.12** — nunca publicada.
+- **V1.13** — balões das cenas de escrita vertical traduzidos (59 imagens).
+- **V1.14** — varredura completa das 1.296 imagens com texto (redações de leitura, logos do Zoku, tela de conclusão e placas de nome do álbum); imagens otimizadas (76 MB).
+
+### O que está traduzido (V1.14)
 
 - **32.351 mensagens** dos dois jogos (diálogos, sistema, e-mails, macros)
 - **651 textos de script**: escolhas, títulos de cena, cartões de tópico, menus de local
 - **Menus e imagens**: título, Novo Jogo/Continuar/Carregar/Opções/Extras, menu do sistema, salvar/carregar, histórico, extras, mapa
 - **Fonte original** com acentos do português adicionados às letras originais
 
-Logos dos dois jogos traduzidos; créditos originais mantidos. Pendências conhecidas: texto dentro das imagens de fundo de algumas telas, os cartões verticais e a tradução da abertura (vídeo).
+Logos dos dois jogos traduzidos; créditos originais mantidos. Pendência conhecida: a tradução da abertura (vídeo).
 
 ## Porcentagem traduzida por categoria
 
-Medido em dois pontos de vista: o que está traduzido **no arquivo** e o que já foi **confirmado legível no jogo** (até a V1.11).
+Medido em dois pontos de vista: o que está traduzido **no arquivo** e o que já foi **confirmado legível no jogo** (até a V1.14).
 
 | Categoria | No arquivo | Confirmado no jogo |
 |---|---|---|
-| Textos (32.351 mensagens + 651 textos de script) | 100% | 99,4% |
-| Imagens (38 arquivos) | Traduzidas* | — |
+| Textos (32.351 mensagens + 651 textos de script) | 100% | 100% |
+| Imagens (1.296 imagens varridas) | Traduzidas* | — |
 
 - **Textos: 100% no arquivo** — 32.351 mensagens dos dois jogos (diálogos, sistema, e-mails) + 651 textos de script (escolhas, títulos de cena, cartões de tópico, menus de local). Honoríficos e nomes mantidos por escolha.
-- **Textos confirmados no jogo: 99,4%** — as 198 mensagens das cenas de escrita vertical (cena do carrinho e título "Minha mocidade…") ainda não renderizam legíveis: a fonte não tem a tabela de orientação vertical; correção em teste.
-- **Imagens**: menus, título e logos dos dois jogos, opções, salvar/carregar, histórico, extras, mapa — 38 arquivos. *Texto dentro das imagens de fundo de algumas telas e os cartões verticais ainda não foram traduzidos.
+- **Textos confirmados no jogo: 100%** — as 198 mensagens das cenas de escrita vertical (cena do carrinho e título "Minha mocidade…") já renderizam legíveis no jogo (cenas legíveis na V1.11 e balões traduzidos na V1.13).
+- **Imagens**: menus, título e logos dos dois jogos, opções, salvar/carregar, histórico, extras, mapa, balões das cenas verticais (59 imagens, V1.13), redações de leitura, logos do Zoku, tela de conclusão e placas de nome do álbum (V1.14) — varredura completa das 1.296 imagens do jogo, com imagens otimizadas (76 MB). *Imagens sem texto foram mantidas originais; pendência conhecida: a tradução da abertura (vídeo).
 
 ## Prints
 
@@ -72,7 +90,7 @@ Medido em dois pontos de vista: o que está traduzido **no arquivo** e o que já
 
 ## Instalação
 
-1. Baixe o zip da versão desejada (`TraduOregairuVx.zip`, onde `x` é a versão) em [Releases](https://github.com/obikuni/oregairu-ptbr/releases).
+1. Baixe o zip da versão mais recente (`TraduOregairuV1.14.zip`) em [Releases](https://github.com/obikuni/oregairu-ptbr/releases).
 2. Passe o zip inteiro para o cartão SD — um arquivo só vai rápido; não tente passar os arquivos soltos pela rede. Nos testes foi usado o **FTPD** no Switch para transferir o zip.
 3. (Opcional, recomendado) Renomeie a pasta atual `atmosphere/contents/0100E0D0154BC000` para `0100E0D0154BC000_bak`, como backup para voltar atrás em segundos.
 4. No **DBI**, abra o zip com **A** — dentro dele aparece a pasta `atmosphere`. Pressione **+** sobre ela e escolha **Copy**. Volte para a **raiz do cartão SD**, pressione **+** e escolha **Paste**. A pasta `atmosphere` mescla com a sua e os arquivos caem em `atmosphere/contents/0100E0D0154BC000/...`. (Foi o método que funcionou nos testes; o NX-Shell não extraiu o zip.)
@@ -91,13 +109,13 @@ Restaure o backup pelo **Checkpoint** ou pelo **JKSV**. Antes de restaurar, faç
 - Title ID: `0100E0D0154BC000` (os dois jogos são um pacote só)
 - Instalação como mod do Atmosphere, em `atmosphere/contents/0100E0D0154BC000/...`
 - **Fonte original** com acentos do português adicionados às letras originais; honoríficos e nomes mantidos por escolha
-- Pendências conhecidas: texto dentro das imagens de fundo de algumas telas, os cartões verticais, a tradução da abertura (vídeo) e as 198 mensagens de escrita vertical que ainda não renderizam legíveis (a fonte não tem a tabela de orientação vertical; correção em teste)
+- Pendências conhecidas: a tradução da abertura (vídeo). 
 
 ## Arquivos e SHA-256
 
 | Arquivo | Versão | SHA-256 |
 |---|---|---|
-| `TraduOregairuVx.zip` (em [Releases](https://github.com/obikuni/oregairu-ptbr/releases), onde `x` é a versão) | Até a V1.11 | — |
+| `TraduOregairuV1.14.zip` (em [Releases](https://github.com/obikuni/oregairu-ptbr/releases)) | V1.14 | `401f523e855ab7aea54880dab9a3a81ce044740a9a2ce38a3082053b1fcce326` |
 
 ## Reportar problemas
 
