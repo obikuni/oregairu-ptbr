@@ -9,9 +9,17 @@ Tradução de fãs para português brasileiro do pacote **Oregairu My Youth Roma
 - **32.351 mensagens** dos dois jogos (diálogos, sistema, e-mails, macros)
 - **651 textos de script**: escolhas, títulos de cena, cartões de tópico, menus de local
 - **Menus e imagens**: título, Novo Jogo/Continuar/Carregar/Opções/Extras, menu do sistema, salvar/carregar, opções, extras, mapa, redação inicial e **manual completo**
-- **Fonte redesenhada** com acentos do português e letras mais grossas e legíveis
+- **Fonte original** com acentos do português adicionados às letras originais
 
-Logo do jogo e créditos originais mantidos. Pendências conhecidas: texto dentro das capturas de tela do manual, cartões verticais de tópico e placas incidentais de cenário.
+Logos dos dois jogos traduzidos; créditos originais mantidos. Pendências conhecidas: texto dentro das capturas de tela do manual, cartões verticais de tópico e placas incidentais de cenário.
+
+## Porcentagem de tradução (até a V1.11)
+
+Medido em dois pontos de vista: o que está traduzido **no arquivo** e o que já foi **confirmado legível no jogo**.
+
+- **Textos: 100% no arquivo** — 32.351 mensagens dos dois jogos (diálogos, sistema, e-mails) + 651 textos de script (escolhas, títulos de cena, cartões de tópico, menus de local), sem resíduo em japonês. Honoríficos (-san, -chan, -senpai) e nomes são mantidos por escolha.
+- **Textos confirmados no jogo: 99,4%** — as 198 mensagens das cenas de escrita vertical (cena do carro e outras) estão traduzidas, mas ainda não renderizam legíveis; correção em teste.
+- **Imagens**: menus, título e logos dos dois jogos, opções, salvar/carregar, histórico, extras, mapa, redações, cena do silêncio e o manual completo estão traduzidos (38 arquivos). Restam conhecidos: o texto dentro das capturas de tela do manual e os cartões verticais de tópico. Placas e texto incidental de cenário ficam como arte original, por escolha. Não declaramos porcentagem de imagens porque nem todo cenário do jogo foi inventariado visualmente.
 
 ## Prints
 
@@ -27,7 +35,6 @@ Logo do jogo e créditos originais mantidos. Pendências conhecidas: texto dentr
 | ![Print 16](screenshots/print-16.jpg) | ![Print 17](screenshots/print-17.jpg) |
 
 ## Como instalar
-
 
 1. Baixe o zip da versão desejada (`TraduOregairuVx.zip`, onde `x` é a versão) em [Releases](https://github.com/obikuni/oregairu-ptbr/releases).
 2. Passe o zip inteiro para o cartão SD — um arquivo só vai rápido; não tente passar os arquivos soltos pela rede. Nos testes foi usado o **FTPD** no Switch para transferir o zip.
