@@ -24,10 +24,10 @@ Logo do jogo e créditos originais mantidos. Pendências conhecidas: texto dentr
 | ![Print 9](screenshots/print-09.jpg) | ![Print 10](screenshots/print-10.jpg) |
 | ![Print 11](screenshots/print-11.jpg) | ![Print 12](screenshots/print-12.jpg) |
 | ![Print 13](screenshots/print-13.jpg) | ![Print 14](screenshots/print-14.jpg) |
-| ![Print 15](screenshots/print-15.jpg) | ![Print 16](screenshots/print-16.jpg) |
-| ![Print 17](screenshots/print-17.jpg) | |
+| ![Print 16](screenshots/print-16.jpg) | ![Print 17](screenshots/print-17.jpg) |
 
 ## Como instalar
+
 
 1. Baixe o zip da versão desejada (`TraduOregairuVx.zip`, onde `x` é a versão) em [Releases](https://github.com/obikuni/oregairu-ptbr/releases).
 2. Passe o zip inteiro para o cartão SD — um arquivo só vai rápido; não tente passar os arquivos soltos pela rede. Nos testes foi usado o **FTPD** no Switch para transferir o zip.
