@@ -15,16 +15,18 @@ Logo do jogo e créditos originais mantidos. Pendências conhecidas: texto dentr
 
 ## Como instalar
 
-1. Baixe o zip da versão mais recente em [Releases](https://github.com/obikuni/oregairu-ptbr/releases).
-2. Extraia na raiz do cartão SD (o zip já contém `atmosphere/contents/0100E0D0154BC000/romfs/...`).
-3. Reinicie o console se o jogo estava aberto e inicie o jogo.
+1. Baixe o zip da versão desejada (`TraduOregairuVx.zip`, onde `x` é a versão) em [Releases](https://github.com/obikuni/oregairu-ptbr/releases).
+2. Passe o zip inteiro para o cartão SD — um arquivo só vai rápido; não tente passar os arquivos soltos pela rede. Nos testes foi usado o **FTPD** no Switch para transferir o zip.
+3. (Opcional, recomendado) Renomeie a pasta atual `atmosphere/contents/0100E0D0154BC000` para `0100E0D0154BC000_bak`, como backup para voltar atrás em segundos.
+4. No **DBI**, abra o zip com **A** — dentro dele aparece a pasta `atmosphere`. Pressione **+** sobre ela e escolha **Copy**. Volte para a **raiz do cartão SD**, pressione **+** e escolha **Paste**. A pasta `atmosphere` mescla com a sua e os arquivos caem em `atmosphere/contents/0100E0D0154BC000/...`. (Foi o método que funcionou nos testes; o NX-Shell não extraiu o zip.)
+5. Reinicie no Atmosphere e abra o jogo.
 
 Para remover, apague a pasta `atmosphere/contents/0100E0D0154BC000` do SD.
 
 ## Créditos
 
 - Tradução e mod: **Obikuni** + IA "Escravo"
-- Pesquisa pública de formato que ajudou no caminho: [pitifulmonkey](https://pitifulmonkey.dev/projects/oregairu-english-patch/) (relato do patch inglês), Committee of Zero (sc3tools/charset), [wetor/MagesTools](https://github.com/wetor/MagesTools)
+- Pesquisa pública de formato que ajudou no caminho: [pitifulmonkey](https://pitifulmonkey.dev/project/oregairu-english-patch/) (relato do patch inglês), Committee of Zero (sc3tools/charset), [wetor/MagesTools](https://github.com/wetor/MagesTools)
 - Nenhum texto dos patches ingleses foi copiado; a tradução foi feita do japonês.
 
 ## Outras traduções
