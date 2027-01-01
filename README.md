@@ -80,6 +80,12 @@ Medido em dois pontos de vista: o que está traduzido **no arquivo** e o que já
 
 Para remover, apague a pasta `atmosphere/contents/0100E0D0154BC000` do SD.
 
+## Save 100%
+
+[SaveOregairu100V5.zip](SaveOregairu100V5.zip) — save completo (testado) que desbloqueia a galeria, os extras e o conteúdo já lido (read) dos dois jogos (**1** e **Zoku**).
+
+Restaure o backup pelo **Checkpoint** ou pelo **JKSV**. Antes de restaurar, faça backup do seu próprio save, pois ele será substituído.
+
 ## Detalhes técnicos
 
 - Title ID: `0100E0D0154BC000` (os dois jogos são um pacote só)
