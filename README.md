@@ -13,6 +13,20 @@ Tradução de fãs para português brasileiro do pacote **Oregairu My Youth Roma
 
 Logo do jogo e créditos originais mantidos. Pendências conhecidas: texto dentro das capturas de tela do manual, cartões verticais de tópico e placas incidentais de cenário.
 
+## Prints
+
+| | |
+|---|---|
+| ![Print 1](screenshots/print-01.jpg) | ![Print 2](screenshots/print-02.jpg) |
+| ![Print 3](screenshots/print-03.jpg) | ![Print 4](screenshots/print-04.jpg) |
+| ![Print 5](screenshots/print-05.jpg) | ![Print 6](screenshots/print-06.jpg) |
+| ![Print 7](screenshots/print-07.jpg) | ![Print 8](screenshots/print-08.jpg) |
+| ![Print 9](screenshots/print-09.jpg) | ![Print 10](screenshots/print-10.jpg) |
+| ![Print 11](screenshots/print-11.jpg) | ![Print 12](screenshots/print-12.jpg) |
+| ![Print 13](screenshots/print-13.jpg) | ![Print 14](screenshots/print-14.jpg) |
+| ![Print 15](screenshots/print-15.jpg) | ![Print 16](screenshots/print-16.jpg) |
+| ![Print 17](screenshots/print-17.jpg) | |
+
 ## Como instalar
 
 1. Baixe o zip da versão desejada (`TraduOregairuVx.zip`, onde `x` é a versão) em [Releases](https://github.com/obikuni/oregairu-ptbr/releases).
