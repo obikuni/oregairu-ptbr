@@ -29,11 +29,12 @@ Tradução para o português brasileiro dos dois jogos **Yahari Game demo Ore no
 
 | Versão | Estado | Resumo |
 |---|---|---|
-| V1.14 | Publicada (mais recente) | Varredura completa das 1.296 imagens com texto; imagens otimizadas (76 MB); textos 100% no arquivo e legíveis no jogo, inclusive nas cenas verticais | 
+| V1.15 Final | Publicada (mais recente, recomendada) | Cartões de tópico dos dois jogos legíveis (180); Opções/Extras/menu do Zoku corrigidos; capturas do manual traduzidas |
+| V1.14 | Publicada | Varredura completa das 1.296 imagens com texto; imagens otimizadas (76 MB); textos 100% no arquivo e legíveis no jogo, inclusive nas cenas verticais | 
 | V1.13 | Publicada | Balões das cenas de escrita vertical traduzidos (59 imagens) | 
 | Até a V1.11 | Publicada | Textos 100% no arquivo; cenas de escrita vertical legíveis (V1.11) |
 
-A versão mais recente é a **V1.14**. As 198 mensagens das cenas de escrita vertical já renderizam legíveis no jogo (cenas legíveis na V1.11 e balões traduzidos na V1.13), e a V1.14 fez a varredura completa das imagens com texto, com imagens otimizadas (76 MB).
+A versão mais recente é a **V1.15 Final** (recomendada). As 198 mensagens das cenas de escrita vertical já renderizam legíveis no jogo (cenas legíveis na V1.11 e balões traduzidos na V1.13), e a V1.14 fez a varredura completa das imagens com texto, com imagens otimizadas (76 MB).
 
 ## O que cada versão traz
 
@@ -52,8 +53,9 @@ A versão mais recente é a **V1.14**. As 198 mensagens das cenas de escrita ver
 - **V1.12** — nunca publicada.
 - **V1.13** — balões das cenas de escrita vertical traduzidos (59 imagens).
 - **V1.14** — varredura completa das 1.296 imagens com texto (redações de leitura, logos do Zoku, tela de conclusão e placas de nome do álbum); imagens otimizadas (76 MB).
+- **V1.15 Final** — cartões de tópico dos dois jogos legíveis (180); Opções/Extras/menu do Zoku corrigidos; capturas do manual traduzidas.
 
-### O que está traduzido (V1.14)
+### O que está traduzido (V1.15 Final)
 
 - **32.351 mensagens** dos dois jogos (diálogos, sistema, e-mails, macros)
 - **651 textos de script**: escolhas, títulos de cena, cartões de tópico, menus de local
@@ -64,7 +66,7 @@ Logos dos dois jogos traduzidos; créditos originais mantidos. Pendência conhec
 
 ## Porcentagem traduzida por categoria
 
-Medido em dois pontos de vista: o que está traduzido **no arquivo** e o que já foi **confirmado legível no jogo** (até a V1.14).
+Medido em dois pontos de vista: o que está traduzido **no arquivo** e o que já foi **confirmado legível no jogo** (até a V1.15 Final).
 
 | Categoria | No arquivo | Confirmado no jogo |
 |---|---|---|
@@ -73,7 +75,7 @@ Medido em dois pontos de vista: o que está traduzido **no arquivo** e o que já
 
 - **Textos: 100% no arquivo** — 32.351 mensagens dos dois jogos (diálogos, sistema, e-mails) + 651 textos de script (escolhas, títulos de cena, cartões de tópico, menus de local). Honoríficos e nomes mantidos por escolha.
 - **Textos confirmados no jogo: 100%** — as 198 mensagens das cenas de escrita vertical (cena do carrinho e título "Minha mocidade…") já renderizam legíveis no jogo (cenas legíveis na V1.11 e balões traduzidos na V1.13).
-- **Imagens**: menus, título e logos dos dois jogos, opções, salvar/carregar, histórico, extras, mapa, balões das cenas verticais (59 imagens, V1.13), redações de leitura, logos do Zoku, tela de conclusão e placas de nome do álbum (V1.14) — varredura completa das 1.296 imagens do jogo, com imagens otimizadas (76 MB). *Imagens sem texto foram mantidas originais; pendência conhecida: a tradução da abertura (vídeo).
+- **Imagens**: menus, título e logos dos dois jogos, opções, salvar/carregar, histórico, extras, mapa, balões das cenas verticais (59 imagens, V1.13), redações de leitura, logos do Zoku, tela de conclusão e placas de nome do álbum (V1.14); cartões de tópico dos dois jogos legíveis (180), Opções/Extras/menu do Zoku corrigidos e capturas do manual traduzidas (V1.15 Final) — varredura completa das 1.296 imagens do jogo, com imagens otimizadas (76 MB). *Imagens sem texto foram mantidas originais; pendência conhecida: a tradução da abertura (vídeo).
 
 ## Prints
 
@@ -90,7 +92,7 @@ Medido em dois pontos de vista: o que está traduzido **no arquivo** e o que já
 
 ## Instalação
 
-1. Baixe o zip da versão mais recente (`TraduOregairuV1.14.zip`) em [Releases](https://github.com/obikuni/oregairu-ptbr/releases).
+1. Baixe o zip da versão mais recente (`TraduOregairuV1.15.zip`) em [Releases](https://github.com/obikuni/oregairu-ptbr/releases).
 2. Passe o zip inteiro para o cartão SD — um arquivo só vai rápido; não tente passar os arquivos soltos pela rede. Nos testes foi usado o **FTPD** no Switch para transferir o zip.
 3. (Opcional, recomendado) Renomeie a pasta atual `atmosphere/contents/0100E0D0154BC000` para `0100E0D0154BC000_bak`, como backup para voltar atrás em segundos.
 4. No **DBI**, abra o zip com **A** — dentro dele aparece a pasta `atmosphere`. Pressione **+** sobre ela e escolha **Copy**. Volte para a **raiz do cartão SD**, pressione **+** e escolha **Paste**. A pasta `atmosphere` mescla com a sua e os arquivos caem em `atmosphere/contents/0100E0D0154BC000/...`. (Foi o método que funcionou nos testes; o NX-Shell não extraiu o zip.)
@@ -115,7 +117,7 @@ Restaure o backup pelo **Checkpoint** ou pelo **JKSV**. Antes de restaurar, faç
 
 | Arquivo | Versão | SHA-256 |
 |---|---|---|
-| `TraduOregairuV1.14.zip` (em [Releases](https://github.com/obikuni/oregairu-ptbr/releases)) | V1.14 | `401f523e855ab7aea54880dab9a3a81ce044740a9a2ce38a3082053b1fcce326` |
+| `TraduOregairuV1.15.zip` (em [Releases](https://github.com/obikuni/oregairu-ptbr/releases)) | V1.15 Final | `e760368a3ec6058f068d633281effb5371b82bb75b9e2ee51333978c0faf2be2` |
 
 ## Reportar problemas
 
