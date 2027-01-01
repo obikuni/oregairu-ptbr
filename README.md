@@ -53,3 +53,18 @@ Para remover, apague a pasta `atmosphere/contents/0100E0D0154BC000` do SD.
 ## Outras traduções
 
 - [Xenoblade Chronicles 3 PT-BR](https://github.com/obikuni/xenoblade-chronicles-3-ptbr)
+## 💛 Apoie o projeto
+
+Se esta tradução te ajudou, considere uma doação via Pix para o Obikuni:
+
+
+<img src="pix-qr.png" width="220" alt="QR Code Pix">
+
+Chave Pix (aleatória): `5a22132b-7547-4aa6-9970-a40723da073e`
+
+Ou em Bitcoin (rede Bitcoin):
+
+<img src="btc-qr.png" width="220" alt="QR Code Bitcoin">
+
+Endereço BTC: `bc1qnr0synve8x6f5qpz3v4ge43r3v9cgnds327wq9`
+
